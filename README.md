@@ -1,4 +1,13 @@
-## Hi there 👋
+### Hi there, I'm Suboh 👋
+
+I'm an HSC '27 student at Rajuk Uttara Model College and an aspiring engineer based in Dhaka, Bangladesh. I love exploring **Artificial Intelligence, Mathematics, Physics, and Computing**.
+
+- 🔭 **Currently exploring:** Python, C++, AI tools, and algorithmic problem-solving
+- 🧠 **Interests:** Artificial Intelligence, Physics, Math, and Computer Hardware
+- 🎯 **Goal:** Building practical coding projects and preparing for engineering university admissions
+
+---
+*Thanks for stopping by my GitHub!*
 
 <!--
 **rafsun-debug/rafsun-debug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
